@@ -32,3 +32,11 @@ Los registros Sisbén son datos administrativos, no estimaciones del total de ha
 - `index.html`, `style.css`, `app.js`: interfaz web.
 - `aipe-sisben-2024.csv`: datos agregados.
 - `analisis_aipe.py`: ejemplo reproducible.
+
+## Caso de teledetección: áreas potencialmente quemadas
+
+[Estudio de incendios de Aipe](https://isacor-source.github.io/incendios-aipe.html): script de Google Earth Engine aportado por Isaac Córdoba. Integra VIIRS NOAA-20 (FRP > 10 MW), buffers de 2 km, Sentinel-2, dNBR > 0,40 y exclusión de agua mediante NDWI > 0,10. La versión pública reemplaza la ruta privada de municipios por un parámetro, ajusta fechas finales exclusivas y emplea clipToCollection. No se ejecutó en GEE ni se validaron resultados cartográficos al publicar.
+
+- `incendios-aipe.html`: ficha del proyecto y calculadora educativa de dNBR.
+- `gee-incendios-aipe.js`: código adaptado para compartir.
+- `incendios.js`: interacción ilustrativa; no ejecuta Earth Engine.
