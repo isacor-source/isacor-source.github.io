@@ -40,3 +40,5 @@ Los registros Sisbén son datos administrativos, no estimaciones del total de ha
 - `incendios-aipe.html`: ficha del proyecto y calculadora educativa de dNBR.
 - `gee-incendios-aipe.js`: código adaptado para compartir.
 - `incendios.js`: interacción ilustrativa; no ejecuta Earth Engine.
+
+La portada muestra una animación conceptual de las doce etapas cartográficas del estudio. No representa capas georreferenciadas ni resultados observados; se sustituirá por las exportaciones originales cuando estén disponibles.
